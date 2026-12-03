@@ -79,7 +79,7 @@
 :ATTRSEL=N
 :ATTRINLEN=3
 :ATTRSHORT=Z Home
-:ATTRDEFAULT=0
+:ATTRDEFAULT=25
 :ATTREND
 *-----------------------------------
 :ATTRNAME=TRAVERSE RATE
@@ -124,7 +124,7 @@
 :ATTREND
 *-----------------------------------
 :LIBRARY=.\GRBL-Post.LIB
-:LIBRARY=..\..\..\..\CAMWorksData\UPG-2\MasterLibraryFiles\MILL.LIB
+:LIBRARY=..\CAMWorksData\UPG-2\MasterLibraryFiles\MILL.LIB
 *-----------------------------------
 :ATTRNAME=setup
 :ATTRTYPE=LIST
@@ -135,9 +135,9 @@
 :ATTRLIST=program id
 :ATTRLISTDEF=1
 :ATTRLIST=material
-:ATTRLISTDEF=STEEL
+:ATTRLISTDEF=WOOD
 :ATTRLIST=thickness
-:ATTRLISTDEF=.125
+:ATTRLISTDEF=18
 :ATTRLIST=part number
 :ATTRLISTDEF=1
 :ATTRLIST=job name
@@ -265,7 +265,7 @@
 :OPEREND
 *-----------------------------------
 :OPERID=MILL_PROFILING
-:OPERLIST=machine compensation
+*:OPERLIST=machine compensation
 :OPERLIST=display tool offset
 :OPERLIST=abs inc
 :OPERLIST=work coord
@@ -298,254 +298,6 @@
 :OPERLIST=multiaxis best solution
 :OPERLIST=multiaxis rotary angle
 :OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
-:OPERLIST=tool retract distance
-:OPERLIST=pole angle tolerance
-:OPERLIST=auto pole angle
-:OPERLIST=pole handling
-:OPERLIST=interpolation type
-:OPERLIST=retract and rewind
-:OPERLIST=rewind angle
-:OPERLIST=multiaxis best solution
-:OPERLIST=multiaxis rotary angle
-:OPERLIST=use machine limits
-:OPERLIST=auto angle pair
-:OPERLIST=other angle pair
-:OPERLIST=angle change limit
-:OPERLIST=interpolation angle step
-:OPERLIST=using int distance
-:OPERLIST=interpolation distance
 :OPEREND
 *-----------------------------------
 :OPERID=MILL_SLICE_CUT
@@ -585,64 +337,55 @@
 :OPEREND
 *------------------------------
 :SECTION=START_OF_TAPE
-:T:(Start of Tape)<EOL>
-:T:<BLANK><EOL>
-:T:(Made in : UPC)<EOL>
-:T:(FluidNC controller)<EOL>
-:T:<BLANK><EOL>
-:T:<S_PART_NUMBER><EOL>
-:T:<S_PART_NAME><EOL>
-:T:<S_PROGRAMMER><EOL>
-:T:<S_OPERATION_NUMBER><EOL>
-:T:<S_DATE><EOL>
-:T:<BLANK><EOL>
-:T:<N><G:90><G:94><G:17><G!:ENGMET><G!:80><EOL>
-
+:T:<N>G0 G54 G17 G21 G40 G49 G90 G94<EOL>
 *
 :SECTION=INIT_TOOL_CHANGE_MILL
 :T:<BLANK><EOL>
-:T:(Init Tool Change)<EOL>
 :T:<N><TOOL_COMMENT><EOL>
-:T:<N><G:53><EOL>
-:T:<N><G:00> Z-2 <EOL>
-
+:T:<N><G:90><G:00> Z25. <EOL>
+:T:<N><M!:05><EOL>
+:T:<N>(MSG Change to<T!:TOOL>)<EOL>
+:T:<N><M!:00><EOL>
 :T:<N><G!:work_coord><EOL>
 :T:<N><S!><M!:SPINDLE_DIR><EOL>
 :T:<N><M!:COOLANT_TYPE><EOL>
-:T:<N><G:04> P1 <EOL>
+:T:<N><G:04> P3 <EOL>
 *
 :SECTION=INIT_PRELOAD_TOOL_CHANGE_MILL
 :T:<BLANK><EOL>
-:T:(Init Tool Change)<EOL>
 :T:<N><TOOL_COMMENT><EOL>
-:T:<N><G:53><G:00> Z-2 <EOL>
-
+:T:<N><G:90><G:00> Z25. <EOL>
+:T:<N><M!:05><EOL>
+:T:<N>(MSG Change to<T!:TOOL>)<EOL>
+:T:<N><M!:00><EOL>
 :T:<N><G!:work_coord><EOL>
 :T:<N><S!><M!:SPINDLE_DIR><EOL>
 :T:<N><M!:COOLANT_TYPE><EOL>
-:T:<N><G:04> P1 <EOL>
+:T:<N><G:04> P3 <EOL>
 *
 :SECTION=SUB_TOOL_CHANGE_MILL
 :T:<BLANK><EOL>
-:T:(Init Tool Change)<EOL>
 :T:<N><TOOL_COMMENT><EOL>
-:T:<N><G:53><G:00> Z-2 <EOL>
-
+:T:<N><G:90><G:00> Z25. <EOL>
+:T:<N><M!:05><EOL>
+:T:<N>(MSG Change to<T!:TOOL>)<EOL>
+:T:<N><M!:00><EOL>
 :T:<N><G!:work_coord><EOL>
 :T:<N><S!><M!:SPINDLE_DIR><EOL>
 :T:<N><M!:COOLANT_TYPE><EOL>
-:T:<N><G:04> P1 <EOL>
+:T:<N><G:04> P3 <EOL>
 *
 :SECTION=SUB_PRELOAD_TOOL_CHANGE_MILL
 :T:<BLANK><EOL>
-:T:(Init Tool Change)<EOL>
 :T:<N><TOOL_COMMENT><EOL>
-:T:<N><G:53><G:00> Z-2 <EOL>
-
+:T:<N><G:90><G:00> Z25. <EOL>
+:T:<N><M!:05><EOL>
+:T:<N>(MSG Change to<T!:TOOL>)<EOL>
+:T:<N><M!:00><EOL>
 :T:<N><G!:work_coord><EOL>
 :T:<N><S!><M!:SPINDLE_DIR><EOL>
 :T:<N><M!:COOLANT_TYPE><EOL>
-:T:<N><G:04> P1 <EOL>
+:T:<N><G:04> P3 <EOL>
 *
 *:SECTION=FIRST_RAPID_Z_MOVE_DOWN_MILL
 *
@@ -651,62 +394,55 @@
 *:SECTION=FIVE_AXIS_FIRST_RAPID_Z_DOWN
 *
 :SECTION=RAPID_Z_MOVE_DOWN_MILL
-:T:(Rapid Z Down)<EOL>
 :T:<N><G:90><G:00><Z><EOL>
 *
 *:SECTION=FIVE_AXIS_RAPID_Z_MOVE_DOWN
 *
 :SECTION=RAPID_Z_MOVE_UP_MILL
-:T:(Rapid Z up)<EOL>
 :T:<N><G:90><G:00><Z><EOL>
 *
 *:SECTION=FIVE_AXIS_RAPID_Z_MOVE_UP
 *
 :SECTION=LAST_RAPID_Z_MOVE_UP_MILL
-:T:(Last Rapid Z Up)<EOL>
-:T:<N><G:90><G><Z><M:09><EOL>
+:T:<N><G:90><G:00><Z><M:09><EOL>
 *
 *:SECTION=FIVE_AXIS_LAST_RAPID_Z_MOVE_UP
 *
 :SECTION=RAPID_FROM_TOOL_CHANGE_MILL
-:T:(Rapid From Tool Change)<EOL>
+:T:<BLANK><EOL>
 :T:<N><S><M:SPINDLE_DIR><EOL>
 :T:<N><W_COORD!><G!:00><G!:90><X!><Y!><EOL>
 *
 :SECTION=RAPID_LEADIN_FROM_TOOL_CHANGE_MILL
-:T:(Rapid Leadin From T.Chg)<EOL>
 :T:<N><S><M:SPINDLE_DIR><EOL>
-:T:<N><W_COORD!><G:COMP><COMP_NUMBER><G!:00><G!:90><X!><Y!><EOL>
+:T:<N><W_COORD!><G!:00><G!:90><X!><Y!><EOL>
 *
-:SECTION=FIVE_AXIS_RAPID_FROM_T_CHANGE
-:T:<N><S><M:SPINDLE_DIR><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
-:T:<N><W_COORD!><G!:00><G!:90><X!><Y!><A!><B!><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5ON)><EOL>ENDIF
+*:SECTION=FIVE_AXIS_RAPID_FROM_T_CHANGE
+*:T:<N><S><M:SPINDLE_DIR><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
+*:T:<N><W_COORD!><G!:00><G!:90><X!><Y!><A!><B!><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5ON)><EOL>ENDIF
 *
 :SECTION=RAPID_MOVE_MILL
-:T:(Rapid Move)<EOL>
 :T:<N><S><M:SPINDLE_DIR><EOL>
 :T:<N><G:ABSINC><W_COORD><G:00><X!><Y!><EOL>
 *
 :SECTION=RAPID_LEADIN_MOVE_MILL
-:T:(Rapid Leadin Move)<EOL>
 :T:<N><S><M:SPINDLE_DIR><EOL>
-:T:<N><G:ABSINC><W_COORD><G:COMP><COMP_NUMBER><G:00><X!><Y!><EOL>
+:T:<N><G:ABSINC><W_COORD><G:00><X!><Y!><EOL>
 *
 :SECTION=RAPID_LEADOUT_MOVE_MILL
-:T:(Rapid Leadout Move)<EOL>
 :T:<N><G:ABSINC><G:40><G:00><X!><Y!><EOL>
 *
-:SECTION=FIVE_AXIS_RAPID_MOVE_MILL
-:T:<N><S><M:SPINDLE_DIR><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_A)>.00005 THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_B)>.00005 THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
-:T:<N><G:ABSINC><W_COORD><G:00><X><Y><Z><A><B><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5ON)><EOL>ENDIF
+*:SECTION=FIVE_AXIS_RAPID_MOVE_MILL
+*:T:<N><S><M:SPINDLE_DIR><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_A)>.00005 THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_B)>.00005 THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
+*:T:<N><G:ABSINC><W_COORD><G:00><X><Y><Z><A><B><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5ON)><EOL>ENDIF
 *
 *:SECTION=RAPID_TO_TOOL_CHANGE_MILL
 *
@@ -715,83 +451,77 @@
 *:SECTION=FIVE_AXIS_RAPID_TO_T_CHANGE
 *
 :SECTION=FEED_Z_MOVE_DOWN_MILL
-:T:(Feed Z Down)<EOL>
 :T:<N><G:90><G:94><G:01><Z><F><M:COOLANT_TYPE><EOL>
 *
 *:SECTION=FIVE_AXIS_FEED_Z_MOVE_DOWN
 *
 :SECTION=LINE_LEADIN_MOVE_MILL
-:T:(Line Leadin Move)<EOL>
 :T:<N><G:ABSINC><G:94><W_COORD><G:01><X!><Y!><Z><F><EOL>
 *
 :SECTION=LINE_MOVE_MILL
-:T:(Line Move)<EOL>
 :T:<N><G:ABSINC><G:94><G:01><X!><Y!><Z!><F><EOL>
 *
 *:SECTION=FASTLINE
 *
-:SECTION=FIVE_AXIS_LINE_MOVE_MILL
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:A_LOCK><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:B_LOCK><EOL>ENDIF
-:T:IF USING_REVERSE_FEEDRATE=YES THEN <N><G:ABSINC><G:F_TYPE><G:01><X><Y><Z><A><B><F><EOL>ENDIF
-:T:IF USING_REVERSE_FEEDRATE=NO THEN <N><G:ABSINC><G:GC(G_FPM)><G:01><X><Y><Z><A><B><F><EOL>ENDIF
+*:SECTION=FIVE_AXIS_LINE_MOVE_MILL
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:A_LOCK><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:B_LOCK><EOL>ENDIF
+*:T:IF USING_REVERSE_FEEDRATE=YES THEN <N><G:ABSINC><G:F_TYPE><G:01><X><Y><Z><A><B><F><EOL>ENDIF
+*:T:IF USING_REVERSE_FEEDRATE=NO THEN <N><G:ABSINC><G:GC(G_FPM)><G:01><X><Y><Z><A><B><F><EOL>ENDIF
 *
 :SECTION=LINE_LEADOUT_MOVE_MILL
-:T:(Line Leadout Move)<EOL>
 :T:<N><G:ABSINC><G:94><G:40><G:01><X><Y><Z><F><EOL>
 *
 :SECTION=ARC_MOVE_MILL
-:T:(Arc Move)<EOL>
-:T:<N><G:94><G:ARC_DIR><X><Y><Z><I><J><F><EOL>
+:T:<N><G:ABSINC><G:94><G:ARC_DIR><X><Y><Z><I><J><F><EOL>
 *
 :SECTION=RADIUS_MOVE_MILL
-:T:(Radius Move)<EOL>
 :T:<N><G:ABSINC><G:94><G:ARC_DIR><X><Y><Z><R><F><EOL>
 *
 *:SECTION=DRILL_POSITION
 *
-:SECTION=DRILLING_CYCLE
-:T:<N><G:ABSINC><G:81><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=DRILLING_CYCLE
+*:T:<N><G:ABSINC><G:81><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=SPOT_DRILLING_CYCLE
-:T:<N><G:ABSINC><G:82><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> P<%:(POST_DWELL*1000)><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=SPOT_DRILLING_CYCLE
+*:T:<N><G:ABSINC><G:82><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> P<%:(POST_DWELL*1000)><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=PECKING_CYCLE
-:T:<N><G:ABSINC><G:83><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><SUB_PECK><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=PECKING_CYCLE
+*:T:<N><G:ABSINC><G:83><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><SUB_PECK><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=VARIABLE_PECKING_CYCLE
-:T:<N><G:ABSINC><G:83><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><SUB_PECK><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=VARIABLE_PECKING_CYCLE
+*:T:<N><G:ABSINC><G:83><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><SUB_PECK><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=TAPPING_CYCLE
-:T:<N><G:ABSINC><G:84><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=TAPPING_CYCLE
+*:T:<N><G:ABSINC><G:84><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
 *
 *:SECTION=RIGID_TAPPING_CYCLE
 *
-:SECTION=REAMING_CYCLE
-:T:<N><G:ABSINC><G:85><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=REAMING_CYCLE
+*:T:<N><G:ABSINC><G:85><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=BORING_CYCLE
-:T:<N><G:ABSINC><G:86><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=BORING_CYCLE
+*:T:<N><G:ABSINC><G:86><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=BACK_BORING_CYCLE
-:T:<N><G:ABSINC><G:87><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> Q<#:POST_SHIFT><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=BACK_BORING_CYCLE
+*:T:<N><G:ABSINC><G:87><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> Q<#:POST_SHIFT><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=BORE_DWELL_CYCLE
-:T:<N><G:ABSINC><G:88><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> P<%:(POST_DWELL*1000)><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=BORE_DWELL_CYCLE
+*:T:<N><G:ABSINC><G:88><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> P<%:(POST_DWELL*1000)><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=REAM_DWELL_CYCLE
-:T:<N><G:ABSINC><G:89><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> P<%:(POST_DWELL*1000)><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=REAM_DWELL_CYCLE
+*:T:<N><G:ABSINC><G:89><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> P<%:(POST_DWELL*1000)><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=HIGH_SPEED_PECK_CYCLE
-:T:<N><G:ABSINC><G:73><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><SUB_PECK><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=HIGH_SPEED_PECK_CYCLE
+*:T:<N><G:ABSINC><G:73><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><SUB_PECK><F!><M:COOLANT_TYPE><EOL>
 *
-:SECTION=REVERSE_TAPPING_CYCLE
-:T:<N><G:ABSINC><G:74><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=REVERSE_TAPPING_CYCLE
+*:T:<N><G:ABSINC><G:74><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH><F!><M:COOLANT_TYPE><EOL>
 *
 *:SECTION=RIGID_REVERSE_TAPPING_CYCLE
 *
-:SECTION=FINE_BORING_CYCLE
-:T:<N><G:ABSINC><G:76><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> Q<#:POST_SHIFT><F!><M:COOLANT_TYPE><EOL>
+*:SECTION=FINE_BORING_CYCLE
+*:T:<N><G:ABSINC><G:76><G:PLANE><X><Y><Z_CLEAR><Z_DEPTH> Q<#:POST_SHIFT><F!><M:COOLANT_TYPE><EOL>
 *
 *:SECTION=GUN_DRILLING
 *
@@ -837,50 +567,50 @@
 *
 *:SECTION=SQUARE_Y_PATTERN
 *
-:SECTION=CONTINUE_DRILL_CYCLE
-:T:IF USING_4TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_A)>.00005 THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_B)>.00005 THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
-:T:<N><G:ABSINC><W_COORD><X><Y><A><B><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5ON)><EOL>ENDIF
+*:SECTION=CONTINUE_DRILL_CYCLE
+*:T:IF USING_4TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_A)>.00005 THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_B)>.00005 THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
+*:T:<N><G:ABSINC><W_COORD><X><Y><A><B><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5ON)><EOL>ENDIF
 *
-:SECTION=DRILL_AT_ANGLE
-:T:<N><G:91><X><Y> L<%:((NUM_HITS-1)-SKIP_1ST_HIT)><EOL>
+*:SECTION=DRILL_AT_ANGLE
+*:T:<N><G:91><X><Y> L<%:((NUM_HITS-1)-SKIP_1ST_HIT)><EOL>
 *
 :SECTION=CANCEL_DRILL_CYCLE
-:T:<N><G:80><G:90><Z!:OPR_Z_RAPID_PLANE><EOL>
+:T:<N><G:00><G:90><Z!:OPR_Z_RAPID_PLANE><EOL>
 *
 :SECTION=END_DRILL_CYCLE
-:T:<N><G:80><G:90><Z!:OPR_Z_RAPID_PLANE><M:09><EOL>
+:T:<N><G:00><G:90><Z!:OPR_Z_RAPID_PLANE><M:09><EOL>
 *
 :SECTION=PROGRAM_STOP
 :T:(Program Stop)<EOL>
 :T:<N><M:00><EOL>
 *
-:SECTION=ABSOLUTE_PRESET
-:T:(Absolute Present)<EOL>
-:T:<N><G:52><X><Y><Z><EOL>
+*:SECTION=ABSOLUTE_PRESET
+*:T:(Absolute Present)<EOL>
+*:T:<N><G:52><X><Y><Z><EOL>
 *
-:SECTION=BEG_MACRO_MILL
-:T:O<"%4LT":(program_number+CURRENT_MACRO_NUMBER)><EOL>
+*:SECTION=BEG_MACRO_MILL
+*:T:O<"%4LT":(program_number+CURRENT_MACRO_NUMBER)><EOL>
 *
-:SECTION=END_MACRO_MILL
-:T:<N><G:90><EOL>
-:T:<N><M:99><EOL>
+*:SECTION=END_MACRO_MILL
+*:T:<N><G:90><EOL>
+*:T:<N><M:99><EOL>
 *
-:SECTION=MACRO_CALL_MILL
-:T:<N><G:90><EOL>
-:T:<N><G:52><X_OFFSET><Y_OFFSET><EOL>
-:T:<N><M:98> P<"%4LT":(program_number+CURRENT_MACRO_NUMBER)><EOL>
+*:SECTION=MACRO_CALL_MILL
+*:T:<N><G:90><EOL>
+*:T:<N><G:52><X_OFFSET><Y_OFFSET><EOL>
+*:T:<N><M:98> P<"%4LT":(program_number+CURRENT_MACRO_NUMBER)><EOL>
 *
 *:SECTION=MACRO_RAPID_CALL_MILL
 *
 *:SECTION=MACRO_FIRST_RAPID_CALL_MILL
 *
-:SECTION=MACRO_ROTATE_CALL_MILL
-:T:<N><G:90><EOL>
-:T:<N><G:52><X_OFFSET><Y_OFFSET><Z_OFFSET><EOL>
-:T:<N><M:98> P<"%4LT":(program_number+CURRENT_MACRO_NUMBER)><EOL>
+*:SECTION=MACRO_ROTATE_CALL_MILL
+*:T:<N><G:90><EOL>
+*:T:<N><G:52><X_OFFSET><Y_OFFSET><Z_OFFSET><EOL>
+*:T:<N><M:98> P<"%4LT":(program_number+CURRENT_MACRO_NUMBER)><EOL>
 *
 *:SECTION=MACRO_ROTATE_FIRST_RAPID_CALL_MILL
 *
@@ -892,55 +622,52 @@
 *
 *:SECTION=MACRO_CALL_WORK_COORD_RAPID
 *
-:SECTION=OFFSET_PART
-:T:<N><G:90><EOL>
-:T:<N><G:52><X_OFFSET><Y_OFFSET><EOL>
+*:SECTION=OFFSET_PART
+*:T:<N><G:90><EOL>
+*:T:<N><G:52><X_OFFSET><Y_OFFSET><EOL>
 *
-:SECTION=OFFSET_ROTATE_PART
-:T:<N><G:90><EOL>
-:T:<N><G:52><X_OFFSET><Y_OFFSET><Z_OFFSET><EOL>
+*:SECTION=OFFSET_ROTATE_PART
+*:T:<N><G:90><EOL>
+*:T:<N><G:52><X_OFFSET><Y_OFFSET><Z_OFFSET><EOL>
 *
-:SECTION=OFFSET_X
-:T:<N><G:90><EOL>
-:T:<N><G:52><X_OFFSET><Y_OFFSET><EOL>
+*:SECTION=OFFSET_X
+*:T:<N><G:90><EOL>
+*:T:<N><G:52><X_OFFSET><Y_OFFSET><EOL>
 *
-:SECTION=OFFSET_ROTATE_X
-:T:<N><G:90><EOL>
-:T:<N><G:52><X_OFFSET><Y_OFFSET><Z_OFFSET><EOL>
+*:SECTION=OFFSET_ROTATE_X
+*:T:<N><G:90><EOL>
+*:T:<N><G:52><X_OFFSET><Y_OFFSET><Z_OFFSET><EOL>
 *
-:SECTION=OFFSET_Y
-:T:<N><G:90><EOL>
-:T:<N><G:52><X_OFFSET><Y_OFFSET><EOL>
+*:SECTION=OFFSET_Y
+*:T:<N><G:90><EOL>
+*:T:<N><G:52><X_OFFSET><Y_OFFSET><EOL>
 *
-:SECTION=OFFSET_ROTATE_Y
-:T:<N><G:90><EOL>
-:T:<N><G:52><X_OFFSET><Y_OFFSET><Z_OFFSET><EOL>
+*:SECTION=OFFSET_ROTATE_Y
+*:T:<N><G:90><EOL>
+*:T:<N><G:52><X_OFFSET><Y_OFFSET><Z_OFFSET><EOL>
 *
-:SECTION=ROTATE_X
-:T:<N> A<"#3.3N":ROTATE_ANGLE_X><EOL>
+*:SECTION=ROTATE_X
+*:T:<N> A<"#3.3N":ROTATE_ANGLE_X><EOL>
 *
-:SECTION=ROTATE_Y
-:T:<N> B<"#3.3N":ROTATE_ANGLE_Y><EOL>
+*:SECTION=ROTATE_Y
+*:T:<N> B<"#3.3N":ROTATE_ANGLE_Y><EOL>
 *
-:SECTION=ROTATE_Z
-:T:<N> C<"#3.3N":ROTATE_ANGLE_Z><EOL>
+*:SECTION=ROTATE_Z
+*:T:<N> C<"#3.3N":ROTATE_ANGLE_Z><EOL>
 *
-:SECTION=RESET_X
-:T:<N> A0<EOL>
+*:SECTION=RESET_X
+*:T:<N> A0<EOL>
 *
-:SECTION=RESET_Y
-:T:<N> B0<EOL>
+*:SECTION=RESET_Y
+*:T:<N> B0<EOL>
 *
-:SECTION=RESET_Z
-:T:<N> C0<EOL>
+*:SECTION=RESET_Z
+*:T:<N> C0<EOL>
 *
 :SECTION=END_OF_TAPE
 :T:(End of Tape)<EOL>
-:T:<N><G:53><EOL>
-:T:<N><G:00> Z-2 <EOL>
+:T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M:05><EOL>
-:T:<N><G:04> P1 <EOL>
-:T:<N><G:53><G:00> X-538 Y-568 <EOL>
 :T:<N><M:30><EOL>
 *
 *:SECTION=END_OF_TAPE_PRELOAD
@@ -949,13 +676,12 @@
 :T:<N><OPR_COMMENT><EOL>
 *
 :SECTION=CHANGE_MILL_SPEED
-:T:(Chnage Mill Speed)<EOL>
+:T:(Change Mill Speed)<EOL>
 :T:IF OPR_SPEED=0 THEN <N><M:05><EOL>ENDIF
 :T:IF OPR_SPEED>0 THEN <N><S><M:SPINDLE_DIR><EOL>ENDIF
 *
 :SECTION=OUTPUT_DWELL
-:T:(Output Dwell)<EOL>
-:T:IF CW_DWELL>0 THEN <N><G:04> X<#:CW_DWELL><EOL>ENDIF
+*:T:IF CW_DWELL>0 THEN <N><G:04> X<#:CW_DWELL><EOL>ENDIF
 *
 :SECTION=OUTPUT_COOLANT
 :T:(Output Coolant)<EOL>
@@ -965,32 +691,32 @@
 :T:(Optional Stop)<EOL>
 :T:<N><M:01><EOL>
 *
-:SECTION=5AXIS_RAPID_LEADIN_FROM_TOOL_CHANGE_MILL
-:T:<N><S><M:SPINDLE_DIR><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
-:T:<N><G:ABSINC><W_COORD><G:COMP><COMP_NUMBER><G!:00><X!><Y!><A!><B!><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
+*:SECTION=5AXIS_RAPID_LEADIN_FROM_TOOL_CHANGE_MILL
+*:T:<N><S><M:SPINDLE_DIR><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
+*:T:<N><G:ABSINC><W_COORD><G!:00><X!><Y!><A!><B!><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
 *
-:SECTION=5AXIS_RAPID_LEADIN_MOVE_MILL
-:T:<N><S><M:SPINDLE_DIR><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_A)>.00005 THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_B)>.00005 THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
-:T:<N><G:ABSINC><W_COORD><G:COMP><COMP_NUMBER><G:00><X!><Y!><A><B><EOL>
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5ON)><EOL>ENDIF
+*:SECTION=5AXIS_RAPID_LEADIN_MOVE_MILL
+*:T:<N><S><M:SPINDLE_DIR><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_A)>.00005 THEN <N><M:MC(M_LOCK_OFF)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES AND ABS(INC_ROT_TILT_B)>.00005 THEN <N><M:MC(M_LOCK_5OFF)><EOL>ENDIF
+*:T:<N><G:ABSINC><W_COORD><G:00><X!><Y!><A><B><EOL>
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_ON)><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:MC(M_LOCK_5ON)><EOL>ENDIF
 *
-:SECTION=5AXIS_RAPID_LEADOUT_MOVE_MILL
-:T:<N><G:ABSINC><G:40><G:00><X!><Y!><EOL>
+*:SECTION=5AXIS_RAPID_LEADOUT_MOVE_MILL
+*:T:<N><G:ABSINC><G:40><G:00><X!><Y!><EOL>
 *
-:SECTION=5AXIS_LINE_LEADIN_MOVE_MILL
-:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:A_LOCK><EOL>ENDIF
-:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:B_LOCK><EOL>ENDIF
-:T:IF USING_REVERSE_FEEDRATE=YES THEN <N><G:ABSINC><G:F_TYPE><W_COORD><G:COMP><COMP_NUMBER><G:01><X><Y><Z><A><B><F><EOL>ENDIF
-:T:IF USING_REVERSE_FEEDRATE=NO THEN <N><G:ABSINC><G:GC(G_FPM)><W_COORD><G:COMP><COMP_NUMBER><G:01><X><Y><Z><A><B><F><EOL>ENDIF
+*:SECTION=5AXIS_LINE_LEADIN_MOVE_MILL
+*:T:IF USING_4TH_AXIS_LOCK=YES THEN <N><M:A_LOCK><EOL>ENDIF
+*:T:IF USING_5TH_AXIS_LOCK=YES THEN <N><M:B_LOCK><EOL>ENDIF
+*:T:IF USING_REVERSE_FEEDRATE=YES THEN <N><G:ABSINC><G:F_TYPE><W_COORD><G:01><X><Y><Z><A><B><F><EOL>ENDIF
+*:T:IF USING_REVERSE_FEEDRATE=NO THEN <N><G:ABSINC><G:GC(G_FPM)><W_COORD><G:01><X><Y><Z><A><B><F><EOL>ENDIF
 *
-:SECTION=5AXIS_LINE_LEADOUT_MOVE_MILL
-:T:<N><G:ABSINC><G:94><G:40><G:01><X><Y><Z><A><B><F><EOL>
+*:SECTION=5AXIS_LINE_LEADOUT_MOVE_MILL
+*:T:<N><G:ABSINC><G:94><G:40><G:01><X><Y><Z><A><B><F><EOL>
 *
 :SECTION=BEFORE_ATTRIBUTES
 :T:<N><G:ABSINC><EOL>
@@ -1037,7 +763,7 @@
 :C: OFFSET_RESIDENT=NO
 :C: SEQ=1
 :C: SEQ_INCREMENT=1
-:C: MAX_SEQUENCE=9999
+:C: MAX_SEQUENCE=99999
 :C: WORK_COORD_CONFIG=NO
 :C: END_OF_TAPE_PRELOAD=NO
 :C: NO_SMALL_ARC=NO
@@ -1060,22 +786,6 @@
 :C: USING_5TH_AXIS_LOCK=NO
 :C: WORK_COORDINATE_SUPPORT=NO
 :C: WORK_AND_SUB_SUPPORT=NO
-:C: USING_HAAS_G10_L13=NO
-:C: USING_WORLD_COORDINATES=NO
-:C: SUPPORTING_CL_COOLANT=1
-:C: MAX_ARC_RADIUS=9999
-:C: USING_HAAS_G10_L13=NO
-:C: USING_WORLD_COORDINATES=NO
-:C: SUPPORTING_CL_COOLANT=1
-:C: MAX_ARC_RADIUS=9999
-:C: USING_HAAS_G10_L13=NO
-:C: USING_WORLD_COORDINATES=NO
-:C: SUPPORTING_CL_COOLANT=1
-:C: MAX_ARC_RADIUS=9999
-:C: USING_HAAS_G10_L13=NO
-:C: USING_WORLD_COORDINATES=NO
-:C: SUPPORTING_CL_COOLANT=1
-:C: MAX_ARC_RADIUS=9999
 :C: USING_HAAS_G10_L13=NO
 :C: USING_WORLD_COORDINATES=NO
 :C: SUPPORTING_CL_COOLANT=1
@@ -1191,12 +901,12 @@
 :C: MC(M_COOL_MIST)    =  7  MG(M_COOL_MIST)    =  2  MM(M_COOL_MIST)    = YES
 :C: MC(M_COOL_FLOOD)   =  8  MG(M_COOL_FLOOD)   =  2  MM(M_COOL_FLOOD)   = YES
 :C: MC(M_COOL_OFF)     =  9  MG(M_COOL_OFF)     =  2  MM(M_COOL_OFF)     = YES
-:C: MC(M_COOL_THRU)    = 51  MG(M_COOL_THRU)    =  2  MM(M_COOL_THRU)    = YES
+:C: MC(M_COOL_THRU)    =  8  MG(M_COOL_THRU)    =  2  MM(M_COOL_THRU)    = YES
 :C: MC(M_CW_FLOOD)     = 13  MG(M_CW_FLOOD)     =  1  MM(M_CW_FLOOD)     = YES
 :C: MC(M_CCW_FLOOD)    = 14  MG(M_CCW_FLOOD)    =  1  MM(M_CCW_FLOOD)    = YES
 :C: MC(M_ORIENT)       = 19  MG(M_ORIENT)       =  0  MM(M_ORIENT)       = NO
 :C: MC(M_END_PROG)     = 30  MG(M_END_PROG)     =  0  MM(M_END_PROG)     = NO
-:C: MC(M_COOL_THRU)    = 50  MG(M_COOL_THRU)    =  1  MM(M_COOL_THRU)    = YES
+*:C: MC(M_COOL_THRU)    = 50  MG(M_COOL_THRU)    =  1  MM(M_COOL_THRU)    = YES
 :C: MC(M_SUB_CALL)     = 98  MG(M_SUB_CALL)     =  0  MM(M_SUB_CALL)     = NO
 :C: MC(M_SUB_END)      = 99  MG(M_SUB_END)      =  0  MM(M_SUB_END)      = NO
 :C: MC(M_LOCK_ON)      = 10  MG(M_LOCK_ON)      =  3  MM(M_LOCK_ON)      = YES
