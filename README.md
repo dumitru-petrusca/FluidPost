@@ -18,7 +18,7 @@ To test, I connect to my controller using UGS (https://winder.github.io/ugs_webs
 
 Output notes:
 - No machine coordinates (G53) are used, so the machine does not need to be homed. All moves are in the work coordinate system (G54, Z0 = top of stock).
-- Program starts with `G0 G54 G17 G21 G40 G49 G90 G94` (metric).
+- Program starts with `G0 G54 G17 G21 G40 G90 G94` (metric).
 - Tool change is manual: `G0 Z25.` (safe Z), `M5`, `(MSG Change to T<n>)`, `M0` pause. Change the tool, re-zero Z, then cycle start (`~`) to continue; the spindle restarts with a 3 s spin-up dwell.
 - Drilling is output as long-hand G0/G1 moves (canned cycles disabled).
 - Program ends with `G0 Z25.`, `M5`, `M30`.
