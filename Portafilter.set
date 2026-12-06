@@ -4,7 +4,7 @@
 ( CONTROLLER=FLUIDNC )
 ( MATERIAL=  )
 ( THICKNESS=25.4 )
-( ESTIMATED MACHINE TIME=0 HRS.  14 MIN.  59 SEC. )
+( ESTIMATED MACHINE TIME=0 HRS.  4 MIN.  48 SEC. )
 ( STATION  TOOL TYPE  DIAMETER  CORNER RADIUS  DESCRIPTION               )
 ( -------  ---------  --------  -------------  -------------------- )
 (  001     ENDMILL      006.35                            1/4 end mill  )
