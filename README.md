@@ -22,7 +22,7 @@ Output notes:
 - Tool change is manual: `G0 Z25.` (safe Z), `M5`, `(MSG Change to T<n>)`, `M0` pause. Change the tool, re-zero Z, then cycle start (`~`) to continue; the spindle restarts with a 3 s spin-up dwell.
 - Drilling is output as long-hand G0/G1 moves (canned cycles disabled).
 - Program ends with `G0 Z25.`, `M5`, `M30`.
-- Machine-readable comments for G-code viewers/simulators (e.g. TouchNC): `(STOCK L=<length> W=<width> H=<height>)` at the top of the file (before the start line), and `(TOOL T<n> D=<diameter>)` after each tool comment, followed by `(TOOL_CR=<corner radius>)`, `(TOOL_FL=<flute length>)` and `(TOOL_TYPE=<n>)`. Stock values need a stock and Fixture Coordinate System in CAMWorks, otherwise they are 0.
+- Machine-readable comments for G-code viewers/simulators (e.g. TouchNC): `(STOCK L=<length> W=<width> H=<height>)` at the top of the file (before the start line), and `(TOOL T<n> D=<diameter>)` after each tool comment, followed by `(TOOL_CR=<corner radius>)`, `(TOOL_FL=<flute length>)`, `(TOOL_TYPE=<n>)` and `(TOOL_ANGLE=<degrees>)`. Stock values need a stock and Fixture Coordinate System in CAMWorks, otherwise they are 0.
 - `tools/gcode_sim.py` renders the stock after material removal (HTML/STL/USDZ); see its `--help`.
 - Z25 must be reachable above your Z0: without homing there are no soft limits.
 

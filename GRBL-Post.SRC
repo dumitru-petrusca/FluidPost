@@ -348,11 +348,13 @@
 * Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
 :T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
 * Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
-* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number.
+* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
 * TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
 :T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
+* TOOL_ANGLE is an angle in degrees: "N" format = no inch-to-mm conversion.
+:T:<N>(TOOL_ANGLE=<"#3.3N":TOOL_ANGLE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -368,11 +370,13 @@
 * Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
 :T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
 * Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
-* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number.
+* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
 * TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
 :T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
+* TOOL_ANGLE is an angle in degrees: "N" format = no inch-to-mm conversion.
+:T:<N>(TOOL_ANGLE=<"#3.3N":TOOL_ANGLE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -388,11 +392,13 @@
 * Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
 :T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
 * Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
-* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number.
+* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
 * TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
 :T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
+* TOOL_ANGLE is an angle in degrees: "N" format = no inch-to-mm conversion.
+:T:<N>(TOOL_ANGLE=<"#3.3N":TOOL_ANGLE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -408,11 +414,13 @@
 * Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
 :T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
 * Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
-* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number.
+* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
 * TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
 :T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
+* TOOL_ANGLE is an angle in degrees: "N" format = no inch-to-mm conversion.
+:T:<N>(TOOL_ANGLE=<"#3.3N":TOOL_ANGLE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
