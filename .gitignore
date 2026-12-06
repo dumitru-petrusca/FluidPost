@@ -1,0 +1,6 @@
+.DS_Store
+tools/.venv/
+*_sim.html
+*_sim.stl
+*_sim.usdz
+__pycache__/

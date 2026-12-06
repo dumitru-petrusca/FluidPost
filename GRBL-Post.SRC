@@ -337,11 +337,24 @@
 :OPEREND
 *------------------------------
 :SECTION=START_OF_TAPE
+* Stock info at the top of the file, for G-code viewers/simulators (e.g. TouchNC).
+* Requires a stock and Fixture Coordinate System in CAMWorks, otherwise values are 0.
+* STOCK_TYPE needs CAMWorks / SOLIDWORKS CAM 2022+; delete that line if it fails to compile.
+:T:<N>(STOCK_TYPE=<#:STOCK_TYPE>)<EOL>
+:T:<N>(STOCK L=<#:STOCK_LENGTH> W=<#:STOCK_WIDTH> H=<#:STOCK_HEIGHT>)<EOL>
 :T:<N>G0 G54 G17 G21 G40 G90 G94<EOL>
 *
 :SECTION=INIT_TOOL_CHANGE_MILL
 :T:<BLANK><EOL>
 :T:<N><TOOL_COMMENT><EOL>
+* Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
+:T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
+* Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
+* CR=corner radius, NF=number of flutes, FL=flute length, TYPE=CAMWorks tool type number.
+:T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
+:T:<N>(TOOL_NF=<#:TOOL_NUM_FLUTES>)<EOL>
+:T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
+:T:<N>(TOOL_TYPE=<#:TOOL_TYPE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -354,6 +367,14 @@
 :SECTION=INIT_PRELOAD_TOOL_CHANGE_MILL
 :T:<BLANK><EOL>
 :T:<N><TOOL_COMMENT><EOL>
+* Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
+:T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
+* Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
+* CR=corner radius, NF=number of flutes, FL=flute length, TYPE=CAMWorks tool type number.
+:T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
+:T:<N>(TOOL_NF=<#:TOOL_NUM_FLUTES>)<EOL>
+:T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
+:T:<N>(TOOL_TYPE=<#:TOOL_TYPE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -366,6 +387,14 @@
 :SECTION=SUB_TOOL_CHANGE_MILL
 :T:<BLANK><EOL>
 :T:<N><TOOL_COMMENT><EOL>
+* Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
+:T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
+* Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
+* CR=corner radius, NF=number of flutes, FL=flute length, TYPE=CAMWorks tool type number.
+:T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
+:T:<N>(TOOL_NF=<#:TOOL_NUM_FLUTES>)<EOL>
+:T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
+:T:<N>(TOOL_TYPE=<#:TOOL_TYPE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -378,6 +407,14 @@
 :SECTION=SUB_PRELOAD_TOOL_CHANGE_MILL
 :T:<BLANK><EOL>
 :T:<N><TOOL_COMMENT><EOL>
+* Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
+:T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
+* Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
+* CR=corner radius, NF=number of flutes, FL=flute length, TYPE=CAMWorks tool type number.
+:T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
+:T:<N>(TOOL_NF=<#:TOOL_NUM_FLUTES>)<EOL>
+:T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
+:T:<N>(TOOL_TYPE=<#:TOOL_TYPE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
