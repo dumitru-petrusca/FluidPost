@@ -1,0 +1,15 @@
+TOCK_TYPE
+error 1 at 19 in START_OF_TAPE
+Syntax error or unrecognized variable name
+OOL_NUM_FLUTES
+error 1 at 133 in INIT_TOOL_CHANGE_MILL
+Syntax error or unrecognized variable name
+OOL_NUM_FLUTES
+error 1 at 133 in INIT_PRELOAD_TOOL_CHANGE_MILL
+Syntax error or unrecognized variable name
+OOL_NUM_FLUTES
+error 1 at 133 in SUB_TOOL_CHANGE_MILL
+Syntax error or unrecognized variable name
+OOL_NUM_FLUTES
+error 1 at 133 in SUB_PRELOAD_TOOL_CHANGE_MILL
+Syntax error or unrecognized variable name
