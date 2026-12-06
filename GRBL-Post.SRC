@@ -351,7 +351,8 @@
 * CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number.
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
-:T:<N>(TOOL_TYPE=<#:TOOL_TYPE>)<EOL>
+* TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
+:T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -370,7 +371,8 @@
 * CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number.
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
-:T:<N>(TOOL_TYPE=<#:TOOL_TYPE>)<EOL>
+* TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
+:T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -389,7 +391,8 @@
 * CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number.
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
-:T:<N>(TOOL_TYPE=<#:TOOL_TYPE>)<EOL>
+* TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
+:T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
@@ -408,7 +411,8 @@
 * CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number.
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
-:T:<N>(TOOL_TYPE=<#:TOOL_TYPE>)<EOL>
+* TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
+:T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
 :T:<N><G:90><G:00> Z25. <EOL>
 :T:<N><M!:05><EOL>
 :T:<N>(MSG Change to<T!:TOOL>)<EOL>
