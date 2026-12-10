@@ -22,7 +22,7 @@ Output notes:
 - Tool change is manual: `G0 Z25.` (safe Z), `M5`, `(MSG Change to T<n>)`, `M0` pause. Change the tool, re-zero Z, then cycle start (`~`) to continue; the spindle restarts with a 3 s spin-up dwell.
 - Drilling is output as long-hand G0/G1 moves (canned cycles disabled).
 - Program ends with `G0 Z25.`, `M5`, `M30`.
-- Machine-readable comments for G-code viewers/simulators (e.g. TouchNC): `(STOCK L=<length> W=<width> H=<height>)` at the top of the file (before the start line), and `(TOOL T<n> D=<diameter>)` after each tool comment, followed by `(TOOL_CR=<corner radius>)`, `(TOOL_FL=<flute length>)`, `(TOOL_SD=<shank diameter>)`, `(TOOL_TYPE=<n>)`, `(TOOL_SHAPE=<name>)` (e.g. ENDMILL, BALLNOSE, DRILL; see `tool_types.txt`) and `(TOOL_ANGLE=<degrees>)`. Stock values need a stock and Fixture Coordinate System in CAMWorks, otherwise they are 0.
+- Machine-readable comments for G-code viewers/simulators (e.g. TouchNC), in the CAM-neutral format of [TouchNC's gcode-comments.md](https://github.com/dumitru-petrusca/TouchNC/blob/main/docs/gcode-comments.md): `(STOCK L=<length> W=<width> H=<height>)` at the top of the file, and after each tool comment one line `(TOOL T<n> TYPE=<type> D=<diameter> CR=<corner radius> FL=<flute length> SD=<shank diameter> [ANGLE=<point angle>|TAPER=<taper>])`. `TYPE` is the standard name of the CAMWorks tool type (FLAT, BALL, BULL, DRILL, WOODRUFF, ...; codes in `docs/tool_types.txt`). Stock values need a stock and Fixture Coordinate System in CAMWorks, otherwise they are 0.
 - Z25 must be reachable above your Z0: without homing there are no soft limits.
 
 This is work in progress and might not work as you intend. Please test before walking away from your machine. 
