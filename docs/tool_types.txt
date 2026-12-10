@@ -1,69 +1,43 @@
-201 (Endmill)
+CAMWorks / SOLIDWORKS CAM tool type codes (TOOL_TYPE) and the standard tool type GRBL-Post writes
+as TYPE= in the tool line. Standard types: TouchNC docs/gcode-comments.md.
+ANGLE/TAPER: what TOOL_ANGLE is written as. "-" = no TYPE written (unknown or lathe tool).
 
-202 (Ballnose)
+Code  CAMWorks name       Standard TYPE      Angle
+----  ------------------  -----------------  ------
+201   Endmill             FLAT
+202   Ballnose            BALL
+203   Hognose             BULL
+221   Tapered Endmill     TAPERED_FLAT       TAPER
+222   Tapered Ballnose    TAPERED_BALL       TAPER
+223   Tapered Hognose     TAPERED_BULL       TAPER
+204   Drill               DRILL              ANGLE
+205   Bore                BORING_BAR
+206   Ream                REAMER
+207   Tap                 TAP
+208   Center Drill        CENTER_DRILL       ANGLE
+209   Corner Round        RADIUS
+210   Counter Sink        COUNTERSINK        ANGLE
+211   SP Thread Mill      THREAD_MILL
+212   MP Thread Mill      THREAD_MILL_MULTI
+213   Dovetail            DOVETAIL
+214   Keyway              WOODRUFF
+215   Unknown             -
+216   Lollipop            LOLLIPOP
+217   Facemill            FACE
+218   Unknown             -
 
-203 (Hognose)
-
-221 (Tapered Endmill)
-
-222 (Tapered Ballnose)
-
-223 (Tapered Hognose)
-
-204 (Drill)
-
-205 (Bore)
-
-206 (Ream)
-
-207 (Tap)
-
-208 (Center Drill)
-
-209 (Corner Round)
-
-210 (Counter Sink)
-
-211 (SP Thread Mill)
-
-212 (MP Thread Mill)
-
-213 (Dovetail)
-
-214 (Keyway)
-
-215 (Unknown)
-
-216 (Lollipop)
-
-217 (Facemill)
-
-218 (Unknown)
-
-301 (Round)
-
-302 (Square)
-
-303 (Triangle)
-
-304 (Diamond)
-
-305 (Diamond)
-
-306 (Diamond)
-
-315 (Diamond)
-
-316 (Thread)
-
-308 (Groove)
-
-309 (Drill)
-
-310 (Center Drill)
-
-311 (Tap)
-
-317 (Trigon)
-
-318 (Hexagon)
+Lathe (not used by this mill post):
+301   Round               -
+302   Square              -
+303   Triangle            -
+304   Diamond             -
+305   Diamond             -
+306   Diamond             -
+315   Diamond             -
+316   Thread              -
+308   Groove              -
+309   Drill               -
+310   Center Drill        -
+311   Tap                 -
+317   Trigon              -
+318   Hexagon             -
