@@ -16,7 +16,7 @@ Code  CAMWorks name       Standard TYPE      Angle
 207   Tap                 TAP
 208   Center Drill        CENTER             ANGLE
 209   Corner Round        RADIUS
-210   Counter Sink        COUNTERSINK        ANGLE
+210   Counter Sink        COUNTER            ANGLE
 211   SP Thread Mill      THREAD_SP
 212   MP Thread Mill      THREAD_MP
 213   Dovetail            DOVETAIL
