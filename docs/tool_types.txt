@@ -14,7 +14,7 @@ Code  CAMWorks name       Standard TYPE      Angle
 205   Bore                BORE
 206   Ream                REAMER
 207   Tap                 TAP
-208   Center Drill        CENTER_DRILL       ANGLE
+208   Center Drill        CENTER             ANGLE
 209   Corner Round        RADIUS
 210   Counter Sink        COUNTERSINK        ANGLE
 211   SP Thread Mill      THREAD_SP
