@@ -7,9 +7,9 @@ Code  CAMWorks name       Standard TYPE      Angle
 201   Endmill             FLAT
 202   Ballnose            BALL
 203   Hognose             BULL
-221   Tapered Endmill     TAPERED_FLAT       TAPER
-222   Tapered Ballnose    TAPERED_BALL       TAPER
-223   Tapered Hognose     TAPERED_BULL       TAPER
+221   Tapered Endmill     TAPER_FLAT         TAPER
+222   Tapered Ballnose    TAPER_BALL         TAPER
+223   Tapered Hognose     TAPER_BULL         TAPER
 204   Drill               DRILL              ANGLE
 205   Bore                BORE
 206   Ream                REAMER
