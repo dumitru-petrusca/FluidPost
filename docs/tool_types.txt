@@ -11,7 +11,7 @@ Code  CAMWorks name       Standard TYPE      Angle
 222   Tapered Ballnose    TAPERED_BALL       TAPER
 223   Tapered Hognose     TAPERED_BULL       TAPER
 204   Drill               DRILL              ANGLE
-205   Bore                BORING_BAR
+205   Bore                BORE
 206   Ream                REAMER
 207   Tap                 TAP
 208   Center Drill        CENTER_DRILL       ANGLE
