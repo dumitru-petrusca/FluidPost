@@ -348,9 +348,11 @@
 * Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
 :T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
 * Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
-* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
+* CR=corner radius, FL=flute length, SD=shank diameter, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
+* Shank diameter (CAMWorks 2019+), so simulators can tell narrow-neck tools such as Woodruff cutters.
+:T:<N>(TOOL_SD=<#:TOOL_SHANK_DIAMETER>)<EOL>
 * TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
 :T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
 * Tool type name (codes from tool_types.txt). No line is output for unlisted codes.
@@ -390,9 +392,11 @@
 * Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
 :T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
 * Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
-* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
+* CR=corner radius, FL=flute length, SD=shank diameter, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
+* Shank diameter (CAMWorks 2019+), so simulators can tell narrow-neck tools such as Woodruff cutters.
+:T:<N>(TOOL_SD=<#:TOOL_SHANK_DIAMETER>)<EOL>
 * TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
 :T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
 * Tool type name (codes from tool_types.txt). No line is output for unlisted codes.
@@ -432,9 +436,11 @@
 * Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
 :T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
 * Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
-* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
+* CR=corner radius, FL=flute length, SD=shank diameter, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
+* Shank diameter (CAMWorks 2019+), so simulators can tell narrow-neck tools such as Woodruff cutters.
+:T:<N>(TOOL_SD=<#:TOOL_SHANK_DIAMETER>)<EOL>
 * TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
 :T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
 * Tool type name (codes from tool_types.txt). No line is output for unlisted codes.
@@ -474,9 +480,11 @@
 * Machine-readable tool data for G-code viewers/simulators (e.g. TouchNC)
 :T:<N>(TOOL<T!:TOOL> D=<#:TOOL_DIAMETER>)<EOL>
 * Extra tool data, one per line so any variable UPG-2 rejects can be deleted on its own.
-* CR=corner radius, FL=flute length, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
+* CR=corner radius, FL=flute length, SD=shank diameter, TYPE=CAMWorks tool type number, ANGLE=tool angle (deg).
 :T:<N>(TOOL_CR=<#:TOOL_CORNER_RADIUS>)<EOL>
 :T:<N>(TOOL_FL=<#:TOOL_FLUTE_LENGTH>)<EOL>
+* Shank diameter (CAMWorks 2019+), so simulators can tell narrow-neck tools such as Woodruff cutters.
+:T:<N>(TOOL_SD=<#:TOOL_SHANK_DIAMETER>)<EOL>
 * TOOL_TYPE is a code, not a length: "N" format = no inch-to-mm conversion (was printing 201*25.4).
 :T:<N>(TOOL_TYPE=<"#4.0N":TOOL_TYPE>)<EOL>
 * Tool type name (codes from tool_types.txt). No line is output for unlisted codes.
