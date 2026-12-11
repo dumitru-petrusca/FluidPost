@@ -1,4 +1,4 @@
-CAMWorks / SOLIDWORKS CAM tool type codes (TOOL_TYPE) and the standard tool type GRBL-Post writes
+CAMWorks / SOLIDWORKS CAM tool type codes (TOOL_TYPE) and the standard tool type FluidPost writes
 as TYPE= in the tool line. Standard types: TouchNC docs/gcode-comments.md.
 ANGLE/TAPER: what TOOL_ANGLE is written as. "-" = no TYPE written (unknown or lathe tool).
 

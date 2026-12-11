@@ -1,10 +1,10 @@
-# GRBL-Post
-A post processor for CAMWorks / SolidWorks CAM for FluidNC (http://wiki.fluidnc.com/), a GRBL-compatible CNC firmware (https://github.com/grbl/grbl)
+# FluidPost
+A post processor for CAMWorks / SolidWorks CAM for FluidNC (http://wiki.fluidnc.com/).
 
 This is developed using Universal Post Generator (UPG-2) utility available from 
 https://camworks.com/universal-post-generator/
 
-It is intended to be used with FluidNC CNC routers. The output is plain GRBL-style G-code (no canned cycles, cutter compensation, G52 or subprograms), so with little or no modification it should also work with other GRBL controllers.
+It is intended to be used with FluidNC CNC routers. The output is plain G-code (no canned cycles, cutter compensation, G52 or subprograms).
 
 Specifically I'm using it on a RS-CNC32 (https://www.makerfr.com/en/cnc/rs-cnc32/), similar to a Carbide 3D Shapeoko or OPENBUILDS WORKBEE.
 
@@ -29,10 +29,4 @@ This is work in progress and might not work as you intend. Please test before wa
 
 Useful Post information:
 https://wiki.shapeoko.com/index.php/G-Code#Post_Processors
-
-This project has drawn inspiration from:
-http://www.restrictedayerspace.net/cnc/grbl-postprocessor-for-solidworks/
-https://github.com/gnea/grbl/issues/237
 https://hawkridgesys.com/products/cam/post-processors/carbide-3d-shapeoko
-
-However, none of these posts did what I needed or outputted gcode that my grbl controller could work with.

@@ -123,7 +123,7 @@
 :ATTRUSED=1
 :ATTREND
 *-----------------------------------
-:LIBRARY=.\GRBL-Post.LIB
+:LIBRARY=.\FluidPost.LIB
 :LIBRARY=..\CAMWorksData\UPG-2\MasterLibraryFiles\MILL.LIB
 *-----------------------------------
 :ATTRNAME=setup
